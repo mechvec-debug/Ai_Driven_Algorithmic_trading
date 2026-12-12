@@ -18979,3 +18979,987 @@
 2026-12-11 06:45:57,836 [INFO]  -> [ZYDUSWELL.NS] Bypassed status. Failed strict quantitative thresholds.
 2026-12-11 06:45:58,336 [INFO] [Complete] Quant script loops finished successfully. Overwriting metrics...
 2026-12-11 06:46:03,350 [INFO] ✓ Central output matrix overwritten successfully.
+2026-12-12 06:38:15,197 [INFO] =================================================================
+2026-12-12 06:38:15,197 [INFO] RUNNING CONSOLIDATED SYSTEM SCRIPTS
+2026-12-12 06:38:15,197 [INFO] =================================================================
+2026-12-12 06:38:15,545 [WARNING] [AARTIDRUGS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:15,582 [INFO]  -> [AARTIDRUGS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:16,267 [WARNING] [ACE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:16,302 [INFO]  -> [ACE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:16,963 [WARNING] [AFFLE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:16,998 [INFO]  -> [AFFLE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:17,692 [WARNING] [AIAENG.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:17,727 [INFO]  -> [AIAENG.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:18,403 [WARNING] [ALKYLAMINE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:18,438 [INFO]  -> [ALKYLAMINE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:19,129 [WARNING] [ALLCARGO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:19,165 [INFO]  -> [ALLCARGO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:19,813 [WARNING] [AMBER.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:19,847 [INFO]  -> [AMBER.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:20,544 [WARNING] [AMBUJACEM.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:20,579 [INFO]  -> [AMBUJACEM.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:21,273 [WARNING] [ANANTRAJ.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:21,308 [INFO]  -> [ANANTRAJ.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:21,963 [WARNING] [ANURAS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:21,999 [INFO]  -> [ANURAS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:22,690 [WARNING] [APLAPOLLO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:22,726 [INFO]  -> [APLAPOLLO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:23,405 [WARNING] [APLLTD.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:23,441 [INFO]  -> [APLLTD.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:24,103 [WARNING] [APOLLO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:24,139 [INFO]  -> [APOLLO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:24,817 [WARNING] [APOLLOHOSP.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:24,851 [INFO]  -> [APOLLOHOSP.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:25,532 [WARNING] [APOLLOTYRE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:25,568 [INFO]  -> [APOLLOTYRE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:26,250 [WARNING] [ARE&M.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:26,285 [INFO]  -> [ARE&M.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:26,957 [WARNING] [ARTEMISMED.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:26,992 [INFO]  -> [ARTEMISMED.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:27,687 [WARNING] [ASAHIINDIA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:27,722 [INFO]  -> [ASAHIINDIA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:28,365 [WARNING] [ASIANENE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:28,400 [INFO]  -> [ASIANENE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:29,086 [WARNING] [ASIANPAINT.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:29,121 [INFO]  -> [ASIANPAINT.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:29,780 [WARNING] [ASKAUTOLTD.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:29,805 [INFO]  -> [ASKAUTOLTD.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:30,494 [WARNING] [ASTRAL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:30,530 [INFO]  -> [ASTRAL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:31,223 [WARNING] [ASTRAZEN.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:31,258 [INFO]  -> [ASTRAZEN.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:31,911 [WARNING] [ATGL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:31,947 [INFO]  -> [ATGL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:32,633 [WARNING] [ATUL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:32,668 [INFO]  -> [ATUL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:33,363 [WARNING] [AUROPHARMA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:33,399 [INFO]  -> [AUROPHARMA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:34,089 [WARNING] [AVANTIFEED.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:34,124 [INFO]  -> [AVANTIFEED.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:34,776 [WARNING] [AYMSYNTEX.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:34,812 [INFO]  -> [AYMSYNTEX.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:35,485 [WARNING] [BAJAJELEC.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:35,521 [INFO]  -> [BAJAJELEC.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:36,181 [WARNING] [BAJAJHCARE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:36,218 [INFO]  -> [BAJAJHCARE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:36,894 [WARNING] [BALKRISIND.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:36,929 [INFO]  -> [BALKRISIND.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:37,621 [WARNING] [BASF.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:37,657 [INFO]  -> [BASF.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:38,366 [WARNING] [BATAINDIA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:38,402 [INFO]  -> [BATAINDIA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:39,076 [WARNING] [BAYERCROP.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:39,111 [INFO]  -> [BAYERCROP.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:39,795 [WARNING] [BBTC.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:39,831 [INFO]  -> [BBTC.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:40,494 [WARNING] [BECTORFOOD.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:40,532 [INFO]  -> [BECTORFOOD.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:41,222 [WARNING] [BERGEPAINT.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:41,258 [INFO]  -> [BERGEPAINT.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:42,056 [WARNING] [BEPL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:42,093 [INFO]  -> [BEPL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:42,799 [WARNING] [BHARATRAS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:42,834 [INFO]  -> [BHARATRAS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:43,494 [WARNING] [BIKAJI.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:43,524 [INFO]  -> [BIKAJI.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:44,212 [WARNING] [BIOCON.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:44,248 [INFO]  -> [BIOCON.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:44,939 [WARNING] [BIRLACORPN.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:44,975 [INFO]  -> [BIRLACORPN.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:45,684 [WARNING] [BLUESTARCO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:45,721 [INFO]  -> [BLUESTARCO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:46,376 [WARNING] [BORORENEW.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:46,413 [INFO]  -> [BORORENEW.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:47,094 [WARNING] [BRIGADE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:47,131 [INFO]  -> [BRIGADE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:47,786 [WARNING] [CAMPUS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:47,820 [INFO]  -> [CAMPUS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:48,486 [WARNING] [CAMLINFINE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:48,522 [INFO]  -> [CAMLINFINE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:49,192 [WARNING] [CAPLIPOINT.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:49,229 [INFO]  -> [CAPLIPOINT.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:49,911 [WARNING] [CARBORUNIV.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:49,947 [INFO]  -> [CARBORUNIV.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:50,618 [WARNING] [CCL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:50,654 [INFO]  -> [CCL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:51,349 [WARNING] [CEATLTD.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:51,386 [INFO]  -> [CEATLTD.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:52,089 [WARNING] [CENTURYPLY.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:52,125 [INFO]  -> [CENTURYPLY.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:52,797 [WARNING] [CERA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:52,831 [INFO]  -> [CERA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:53,520 [WARNING] [CGPOWER.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:53,556 [INFO]  -> [CGPOWER.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:54,252 [WARNING] [CHAMBLFERT.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:54,288 [INFO]  -> [CHAMBLFERT.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:54,940 [WARNING] [CHEMPLASTS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:54,976 [INFO]  -> [CHEMPLASTS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:55,652 [WARNING] [CHENNPETRO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:55,688 [INFO]  -> [CHENNPETRO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:56,382 [WARNING] [CIPLA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:56,419 [INFO]  -> [CIPLA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:57,091 [WARNING] [CLEAN.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:57,128 [INFO]  -> [CLEAN.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:57,815 [WARNING] [COALINDIA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:57,851 [INFO]  -> [COALINDIA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:58,518 [WARNING] [COCHINSHIP.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:58,554 [INFO]  -> [COCHINSHIP.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:59,227 [WARNING] [COLPAL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:38:59,263 [INFO]  -> [COLPAL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:38:59,965 [WARNING] [CONCOR.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:00,002 [INFO]  -> [CONCOR.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:00,700 [WARNING] [COSMOFIRST.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:00,737 [INFO]  -> [COSMOFIRST.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:01,391 [WARNING] [CROMPTON.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:01,428 [INFO]  -> [CROMPTON.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:02,108 [WARNING] [CYIENT.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:02,144 [INFO]  -> [CYIENT.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:02,866 [WARNING] [DABUR.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:02,903 [INFO]  -> [DABUR.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:03,571 [WARNING] [DALBHARAT.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:03,608 [INFO]  -> [DALBHARAT.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:04,301 [WARNING] [DCMSHRIRAM.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:04,337 [INFO]  -> [DCMSHRIRAM.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:05,025 [WARNING] [DEEPAKFERT.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:05,061 [INFO]  -> [DEEPAKFERT.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:05,739 [WARNING] [DEEPAKNTR.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:05,777 [INFO]  -> [DEEPAKNTR.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:06,500 [INFO]  -> [DELHIVERY.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:07,167 [WARNING] [DHANUKA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:07,204 [INFO]  -> [DHANUKA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:07,878 [WARNING] [DIVISLAB.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:07,919 [INFO]  -> [DIVISLAB.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:08,599 [WARNING] [DLINKINDIA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:08,636 [INFO]  -> [DLINKINDIA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:09,324 [WARNING] [DLF.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:09,361 [INFO]  -> [DLF.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:10,008 [WARNING] [DMART.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:10,044 [INFO]  -> [DMART.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:10,718 [WARNING] [DOLLAR.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:10,755 [INFO]  -> [DOLLAR.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:11,449 [WARNING] [DRREDDY.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:11,486 [INFO]  -> [DRREDDY.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:12,136 [WARNING] [DYCL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:12,170 [INFO]  -> [DYCL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:12,853 [WARNING] [ECLERX.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:12,890 [INFO]  -> [ECLERX.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:13,591 [WARNING] [EICHERMOT.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:13,626 [INFO]  -> [EICHERMOT.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:14,323 [WARNING] [EIDPARRY.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:14,359 [INFO]  -> [EIDPARRY.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:15,066 [WARNING] [EKC.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:15,103 [INFO]  -> [EKC.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:15,799 [WARNING] [ELGIEQUIP.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:15,835 [INFO]  -> [ELGIEQUIP.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:16,526 [WARNING] [EMAMILTD.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:16,562 [INFO]  -> [EMAMILTD.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:17,248 [WARNING] [EMUDHRA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:17,281 [INFO]  -> [EMUDHRA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:17,970 [WARNING] [ENDURANCE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:18,006 [INFO]  -> [ENDURANCE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:18,700 [WARNING] [EPL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:18,736 [INFO]  -> [EPL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:19,394 [WARNING] [EUROPRATIK.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:19,409 [INFO]  -> [EUROPRATIK.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:20,091 [WARNING] [FDC.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:20,127 [INFO]  -> [FDC.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:20,824 [WARNING] [FINCABLES.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:20,860 [INFO]  -> [FINCABLES.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:21,532 [WARNING] [FINEORG.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:21,568 [INFO]  -> [FINEORG.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:22,277 [WARNING] [FINPIPE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:22,315 [INFO]  -> [FINPIPE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:22,989 [WARNING] [FLUOROCHEM.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:23,025 [INFO]  -> [FLUOROCHEM.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:23,707 [WARNING] [FMGOETZE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:23,743 [INFO]  -> [FMGOETZE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:24,412 [WARNING] [FORTIS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:24,448 [INFO]  -> [FORTIS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:25,143 [WARNING] [GABRIEL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:25,180 [INFO]  -> [GABRIEL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:25,870 [WARNING] [GAEL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:25,908 [INFO]  -> [GAEL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:26,608 [WARNING] [GAIL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:26,646 [INFO]  -> [GAIL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:27,312 [WARNING] [GALAXYSURF.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:27,348 [INFO]  -> [GALAXYSURF.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:28,018 [WARNING] [GANECOS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:28,054 [INFO]  -> [GANECOS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:28,738 [WARNING] [GARFIBRES.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:28,775 [INFO]  -> [GARFIBRES.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:29,462 [WARNING] [GENESYS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:29,498 [INFO]  -> [GENESYS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:30,161 [WARNING] [GHCLTEXTIL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:30,189 [INFO]  -> [GHCLTEXTIL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:30,854 [WARNING] [GLAND.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:30,890 [INFO]  -> [GLAND.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:31,786 [WARNING] [GLENMARK.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:31,822 [INFO]  -> [GLENMARK.NS] Golden Rule Satisfied but alert is on cooldown (already alerted within the last 24 trading days). Skipping Telegram send.
+2026-12-12 06:39:31,989 [WARNING] [GMMPFAUDLR.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:32,025 [INFO]  -> [GMMPFAUDLR.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:32,727 [WARNING] [GODREJAGRO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:32,764 [INFO]  -> [GODREJAGRO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:33,459 [WARNING] [GODREJCP.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:33,495 [INFO]  -> [GODREJCP.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:34,150 [WARNING] [GOKULAGRO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:34,187 [INFO]  -> [GOKULAGRO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:34,871 [WARNING] [GOODLUCK.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:34,909 [INFO]  -> [GOODLUCK.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:35,581 [WARNING] [GPPL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:35,617 [INFO]  -> [GPPL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:36,303 [WARNING] [GRANULES.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:36,339 [INFO]  -> [GRANULES.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:37,010 [WARNING] [GRAPHITE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:37,046 [INFO]  -> [GRAPHITE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:37,700 [WARNING] [GREENPANEL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:37,736 [INFO]  -> [GREENPANEL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:38,452 [WARNING] [GRINDWELL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:38,488 [INFO]  -> [GRINDWELL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:39,139 [WARNING] [GRWRHITECH.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:39,174 [INFO]  -> [GRWRHITECH.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:39,844 [WARNING] [GSPL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:40,060 [WARNING] [GUJALKALI.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:40,096 [INFO]  -> [GUJALKALI.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:40,647 [INFO]  -> [GUJGASLTD.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:41,313 [WARNING] [GULFOILLUB.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:41,349 [INFO]  -> [GULFOILLUB.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:42,045 [WARNING] [GVT&D.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:42,083 [INFO]  -> [GVT&D.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:42,731 [WARNING] [HARDWYN.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:42,766 [INFO]  -> [HARDWYN.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:43,449 [WARNING] [HAVELLS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:43,485 [INFO]  -> [HAVELLS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:44,236 [INFO]  -> [HEG.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:44,910 [WARNING] [HERANBA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:44,946 [INFO]  -> [HERANBA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:45,637 [WARNING] [HEROMOTOCO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:45,673 [INFO]  -> [HEROMOTOCO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:46,345 [WARNING] [HFCL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:46,381 [INFO]  -> [HFCL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:47,077 [WARNING] [HIKAL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:47,114 [INFO]  -> [HIKAL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:47,802 [WARNING] [HINDALCO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:47,838 [INFO]  -> [HINDALCO.NS] Golden Rule Satisfied but alert is on cooldown (already alerted within the last 24 trading days). Skipping Telegram send.
+2026-12-12 06:39:48,012 [WARNING] [HINDCOPPER.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:48,047 [INFO]  -> [HINDCOPPER.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:48,743 [WARNING] [HINDPETRO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:48,781 [INFO]  -> [HINDPETRO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:49,482 [WARNING] [HINDUNILVR.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:49,518 [INFO]  -> [HINDUNILVR.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:50,180 [WARNING] [HLEGLAS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:50,217 [INFO]  -> [HLEGLAS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:50,896 [WARNING] [HUHTAMAKI.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:50,932 [INFO]  -> [HUHTAMAKI.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:51,483 [INFO]  -> [IBREALEST.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:52,146 [WARNING] [IFBIND.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:52,183 [INFO]  -> [IFBIND.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:52,860 [WARNING] [IGL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:52,899 [INFO]  -> [IGL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:53,571 [WARNING] [INDIGOPNTS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:53,607 [INFO]  -> [INDIGOPNTS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:54,302 [WARNING] [INDNIPPON.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:54,338 [INFO]  -> [INDNIPPON.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:55,032 [WARNING] [INDOCO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:55,069 [INFO]  -> [INDOCO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:55,751 [WARNING] [INDUSTOWER.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:55,788 [INFO]  -> [INDUSTOWER.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:56,450 [WARNING] [INNOVACAP.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:56,475 [INFO]  -> [INNOVACAP.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:57,157 [WARNING] [IOC.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:57,196 [INFO]  -> [IOC.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:57,895 [WARNING] [IPCALAB.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:57,932 [INFO]  -> [IPCALAB.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:58,601 [WARNING] [IPL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:58,637 [INFO]  -> [IPL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:59,313 [WARNING] [ISGEC.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:39:59,349 [INFO]  -> [ISGEC.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:39:59,996 [WARNING] [ITI.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:00,033 [INFO]  -> [ITI.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:00,718 [WARNING] [JAMNAAUTO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:00,755 [INFO]  -> [JAMNAAUTO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:01,434 [WARNING] [JBCHEPHARM.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:01,620 [WARNING] [JINDALSAW.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:01,657 [INFO]  -> [JINDALSAW.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:02,362 [WARNING] [JINDALSTEL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:02,398 [INFO]  -> [JINDALSTEL.NS] Golden Rule Satisfied but alert is on cooldown (already alerted within the last 24 trading days). Skipping Telegram send.
+2026-12-12 06:40:02,568 [WARNING] [JKIL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:02,603 [INFO]  -> [JKIL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:03,278 [WARNING] [JKLAKSHMI.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:03,315 [INFO]  -> [JKLAKSHMI.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:04,019 [WARNING] [JSL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:04,056 [INFO]  -> [JSL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:04,726 [WARNING] [JSWENERGY.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:04,762 [INFO]  -> [JSWENERGY.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:05,428 [WARNING] [JUBLINGREA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:05,464 [INFO]  -> [JUBLINGREA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:06,147 [WARNING] [JUBLPHARMA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:06,184 [INFO]  -> [JUBLPHARMA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:06,874 [WARNING] [KAJARIACER.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:06,910 [INFO]  -> [KAJARIACER.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:07,461 [INFO]  -> [KALPATPOWR.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:08,159 [WARNING] [KANSAINER.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:08,197 [INFO]  -> [KANSAINER.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:08,885 [WARNING] [KEI.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:08,921 [INFO]  -> [KEI.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:09,472 [INFO]  -> [KEPL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:10,136 [WARNING] [KIMS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:10,173 [INFO]  -> [KIMS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:10,874 [WARNING] [KIRLOSBROS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:10,911 [INFO]  -> [KIRLOSBROS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:11,581 [WARNING] [KIRLPNU.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:11,610 [INFO]  -> [KIRLPNU.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:12,284 [WARNING] [KPITTECH.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:12,321 [INFO]  -> [KPITTECH.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:13,004 [WARNING] [KPRMILL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:13,041 [INFO]  -> [KPRMILL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:13,757 [WARNING] [KRBL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:13,793 [INFO]  -> [KRBL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:14,476 [WARNING] [KRSNAA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:14,512 [INFO]  -> [KRSNAA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:15,190 [WARNING] [LALPATHLAB.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:15,227 [INFO]  -> [LALPATHLAB.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:15,904 [WARNING] [LAURUSLABS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:15,941 [INFO]  -> [LAURUSLABS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:16,634 [WARNING] [LGBBROSLTD.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:16,670 [INFO]  -> [LGBBROSLTD.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:17,347 [WARNING] [LIKHITHA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:17,384 [INFO]  -> [LIKHITHA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:18,050 [WARNING] [LINC.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:18,088 [INFO]  -> [LINC.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:18,786 [WARNING] [LINDEINDIA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:18,821 [INFO]  -> [LINDEINDIA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:19,494 [WARNING] [LLOYDSENGG.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:19,531 [INFO]  -> [LLOYDSENGG.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:20,200 [WARNING] [LODHA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:20,237 [INFO]  -> [LODHA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:20,909 [WARNING] [LUMAXTECH.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:20,945 [INFO]  -> [LUMAXTECH.NS] Golden Rule Satisfied but alert is on cooldown (already alerted within the last 24 trading days). Skipping Telegram send.
+2026-12-12 06:40:21,116 [WARNING] [LUPIN.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:21,152 [INFO]  -> [LUPIN.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:21,812 [WARNING] [LUXIND.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:21,848 [INFO]  -> [LUXIND.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:22,519 [WARNING] [LXCHEM.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:22,556 [INFO]  -> [LXCHEM.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:23,217 [WARNING] [MAHLOG.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:23,254 [INFO]  -> [MAHLOG.NS] Golden Rule Satisfied but alert is on cooldown (already alerted within the last 24 trading days). Skipping Telegram send.
+2026-12-12 06:40:23,416 [WARNING] [MANKIND.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:23,444 [INFO]  -> [MANKIND.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:24,118 [WARNING] [MANYAVAR.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:24,153 [INFO]  -> [MANYAVAR.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:24,846 [WARNING] [MARICO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:24,884 [INFO]  -> [MARICO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:25,563 [WARNING] [MARINE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:25,601 [INFO]  -> [MARINE.NS] Golden Rule Satisfied but alert is on cooldown (already alerted within the last 24 trading days). Skipping Telegram send.
+2026-12-12 06:40:25,770 [WARNING] [MARKSANS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:25,807 [INFO]  -> [MARKSANS.NS] Golden Rule Satisfied but alert is on cooldown (already alerted within the last 24 trading days). Skipping Telegram send.
+2026-12-12 06:40:25,990 [WARNING] [MARUTI.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:26,025 [INFO]  -> [MARUTI.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:26,706 [WARNING] [MAXHEALTH.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:26,743 [INFO]  -> [MAXHEALTH.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:27,394 [WARNING] [MEDANTA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:27,426 [INFO]  -> [MEDANTA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:28,102 [WARNING] [MEDPLUS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:28,138 [INFO]  -> [MEDPLUS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:28,806 [WARNING] [METROBRAND.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:28,842 [INFO]  -> [METROBRAND.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:29,526 [WARNING] [METROPOLIS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:29,563 [INFO]  -> [METROPOLIS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:30,246 [WARNING] [MBEL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:30,262 [INFO]  -> [MBEL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:30,951 [WARNING] [MGL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:30,988 [INFO]  -> [MGL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:31,663 [WARNING] [MINDACORP.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:31,699 [INFO]  -> [MINDACORP.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:32,374 [WARNING] [MMTC.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:32,411 [INFO]  -> [MMTC.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:33,096 [WARNING] [MOIL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:33,134 [INFO]  -> [MOIL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:33,819 [WARNING] [MONTECARLO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:33,856 [INFO]  -> [MONTECARLO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:34,551 [WARNING] [MOTHERSON.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:34,590 [INFO]  -> [MOTHERSON.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:35,263 [WARNING] [MOLBIO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:35,271 [INFO]  -> [MOLBIO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:35,947 [WARNING] [MSUMI.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:35,984 [INFO]  -> [MSUMI.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:36,697 [WARNING] [NATCOPHARM.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:36,734 [INFO]  -> [NATCOPHARM.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:37,428 [WARNING] [NATIONALUM.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:37,465 [INFO]  -> [NATIONALUM.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:38,108 [WARNING] [NAZARA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:38,144 [INFO]  -> [NAZARA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:38,837 [WARNING] [NOCIL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:38,874 [INFO]  -> [NOCIL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:39,585 [WARNING] [NRBBEARING.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:39,623 [INFO]  -> [NRBBEARING.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:40,282 [WARNING] [NUVOCO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:40,320 [INFO]  -> [NUVOCO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:40,965 [WARNING] [NYKAA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:41,003 [INFO]  -> [NYKAA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:41,679 [WARNING] [OAL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:41,716 [INFO]  -> [OAL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:42,401 [WARNING] [OBEROIRLTY.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:42,439 [INFO]  -> [OBEROIRLTY.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:43,126 [WARNING] [OIL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:43,163 [INFO]  -> [OIL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:43,859 [WARNING] [OLECTRA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:43,896 [INFO]  -> [OLECTRA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:44,599 [WARNING] [ONGC.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:44,636 [INFO]  -> [ONGC.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:45,301 [WARNING] [ORIENTELEC.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:45,338 [INFO]  -> [ORIENTELEC.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:46,031 [WARNING] [PAGEIND.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:46,066 [INFO]  -> [PAGEIND.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:46,736 [WARNING] [PARACABLES.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:46,774 [INFO]  -> [PARACABLES.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:47,476 [WARNING] [PCBL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:47,513 [INFO]  -> [PCBL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:48,170 [WARNING] [PDMJEPAPER.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:48,207 [INFO]  -> [PDMJEPAPER.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:48,866 [WARNING] [PDSL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:48,903 [INFO]  -> [PDSL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:49,580 [WARNING] [PERSISTENT.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:49,616 [INFO]  -> [PERSISTENT.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:50,295 [WARNING] [PFIZER.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:50,330 [INFO]  -> [PFIZER.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:51,014 [WARNING] [PGHH.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:51,049 [INFO]  -> [PGHH.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:51,737 [WARNING] [PGHL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:51,772 [INFO]  -> [PGHL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:52,438 [WARNING] [PHOENIXLTD.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:52,475 [INFO]  -> [PHOENIXLTD.NS] Golden Rule Satisfied but alert is on cooldown (already alerted within the last 24 trading days). Skipping Telegram send.
+2026-12-12 06:40:52,652 [WARNING] [PIDILITIND.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:52,688 [INFO]  -> [PIDILITIND.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:53,382 [WARNING] [PIIND.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:53,417 [INFO]  -> [PIIND.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:54,084 [WARNING] [PIXTRANS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:54,118 [INFO]  -> [PIXTRANS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:54,784 [WARNING] [PNCINFRA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:54,821 [INFO]  -> [PNCINFRA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:55,491 [WARNING] [POCL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:55,526 [INFO]  -> [POCL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:56,194 [WARNING] [POKARNA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:56,231 [INFO]  -> [POKARNA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:56,907 [WARNING] [POLYCAB.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:56,942 [INFO]  -> [POLYCAB.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:57,617 [WARNING] [POLYMED.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:57,652 [INFO]  -> [POLYMED.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:58,333 [WARNING] [POLYPLEX.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:58,370 [INFO]  -> [POLYPLEX.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:59,041 [WARNING] [POWERINDIA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:59,076 [INFO]  -> [POWERINDIA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:40:59,751 [WARNING] [PPLPHARMA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:40:59,784 [INFO]  -> [PPLPHARMA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:00,468 [WARNING] [PRAKASH.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:00,505 [INFO]  -> [PRAKASH.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:01,200 [WARNING] [PRESTIGE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:01,237 [INFO]  -> [PRESTIGE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:01,890 [WARNING] [PRINCEPIPE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:01,927 [INFO]  -> [PRINCEPIPE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:02,618 [WARNING] [PTC.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:02,656 [INFO]  -> [PTC.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:03,308 [WARNING] [QUESS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:03,345 [INFO]  -> [QUESS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:04,020 [WARNING] [RAILTEL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:04,057 [INFO]  -> [RAILTEL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:04,744 [WARNING] [RAJESHEXPO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:04,780 [INFO]  -> [RAJESHEXPO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:05,479 [WARNING] [RALLIS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:05,516 [INFO]  -> [RALLIS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:06,198 [WARNING] [RAMCOCEM.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:06,234 [INFO]  -> [RAMCOCEM.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:06,920 [WARNING] [RATNAMANI.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:06,957 [INFO]  -> [RATNAMANI.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:07,600 [WARNING] [RBA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:07,637 [INFO]  -> [RBA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:08,314 [WARNING] [RCF.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:08,352 [INFO]  -> [RCF.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:09,050 [WARNING] [REDINGTON.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:09,087 [INFO]  -> [REDINGTON.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:09,758 [WARNING] [RELAXO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:09,794 [INFO]  -> [RELAXO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:10,484 [WARNING] [RELIANCE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:10,522 [INFO]  -> [RELIANCE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:11,204 [WARNING] [RELINFRA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:11,241 [INFO]  -> [RELINFRA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:11,920 [WARNING] [RESPONIND.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:11,957 [INFO]  -> [RESPONIND.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:12,620 [WARNING] [RHIM.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:12,656 [INFO]  -> [RHIM.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:13,328 [WARNING] [ROSSARI.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:13,364 [INFO]  -> [ROSSARI.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:14,047 [WARNING] [ROUTE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:14,083 [INFO]  -> [ROUTE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:14,771 [WARNING] [SAIL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:14,808 [INFO]  -> [SAIL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:15,472 [WARNING] [SANDHAR.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:15,509 [INFO]  -> [SANDHAR.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:16,211 [WARNING] [SANOFI.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:16,246 [INFO]  -> [SANOFI.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:16,936 [WARNING] [SCHAEFFLER.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:16,973 [INFO]  -> [SCHAEFFLER.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:17,680 [WARNING] [SCI.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:17,717 [INFO]  -> [SCI.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:18,403 [WARNING] [SFL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:18,440 [INFO]  -> [SFL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:19,121 [WARNING] [SHAKTIPUMP.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:19,159 [INFO]  -> [SHAKTIPUMP.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:19,838 [WARNING] [SHANTIGEAR.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:19,874 [INFO]  -> [SHANTIGEAR.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:20,553 [WARNING] [SHARDACROP.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:20,590 [INFO]  -> [SHARDACROP.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:21,242 [WARNING] [SHANTIGOLD.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:21,259 [INFO]  -> [SHANTIGOLD.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:21,948 [WARNING] [SHILPAMED.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:21,986 [INFO]  -> [SHILPAMED.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:22,668 [WARNING] [SHYAMMETL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:22,705 [INFO]  -> [SHYAMMETL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:23,401 [WARNING] [SIEMENS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:23,438 [INFO]  -> [SIEMENS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:24,092 [WARNING] [SIS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:24,128 [INFO]  -> [SIS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:24,803 [WARNING] [SJVN.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:24,841 [INFO]  -> [SJVN.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:25,534 [WARNING] [SKFINDIA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:25,570 [INFO]  -> [SKFINDIA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:26,230 [WARNING] [SKIPPER.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:26,267 [INFO]  -> [SKIPPER.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:26,934 [WARNING] [SOBHA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:26,971 [INFO]  -> [SOBHA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:27,641 [WARNING] [SOLARINDS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:27,676 [INFO]  -> [SOLARINDS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:28,333 [WARNING] [SOLARA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:28,369 [INFO]  -> [SOLARA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:29,024 [WARNING] [SONACOMS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:29,062 [INFO]  -> [SONACOMS.NS] Golden Rule Satisfied but alert is on cooldown (already alerted within the last 24 trading days). Skipping Telegram send.
+2026-12-12 06:41:29,217 [WARNING] [SPARC.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:29,253 [INFO]  -> [SPARC.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:29,944 [WARNING] [SRF.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:29,981 [INFO]  -> [SRF.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:30,627 [WARNING] [STYLAMIND.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:30,664 [INFO]  -> [STYLAMIND.NS] Golden Rule Satisfied but alert is on cooldown (already alerted within the last 24 trading days). Skipping Telegram send.
+2026-12-12 06:41:30,856 [WARNING] [SUBROS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:30,892 [INFO]  -> [SUBROS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:31,568 [WARNING] [SUDARSCHEM.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:31,605 [INFO]  -> [SUDARSCHEM.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:32,265 [WARNING] [SUMICHEM.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:32,302 [INFO]  -> [SUMICHEM.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:33,001 [WARNING] [SUNDRMFAST.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:33,037 [INFO]  -> [SUNDRMFAST.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:33,722 [WARNING] [SUNPHARMA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:33,759 [INFO]  -> [SUNPHARMA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:34,443 [WARNING] [SUNTECK.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:34,480 [INFO]  -> [SUNTECK.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:35,157 [WARNING] [SUPRAJIT.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:35,194 [INFO]  -> [SUPRAJIT.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:35,892 [WARNING] [SUPREMEIND.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:35,928 [INFO]  -> [SUPREMEIND.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:36,606 [WARNING] [SUPRIYA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:36,643 [INFO]  -> [SUPRIYA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:37,340 [WARNING] [SYMPHONY.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:37,377 [INFO]  -> [SYMPHONY.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:38,067 [WARNING] [SYNGENE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:38,104 [INFO]  -> [SYNGENE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:38,793 [WARNING] [TARIL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:38,830 [INFO]  -> [TARIL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:39,524 [WARNING] [TATACHEM.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:39,561 [INFO]  -> [TATACHEM.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:40,244 [WARNING] [TATACONSUM.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:40,281 [INFO]  -> [TATACONSUM.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:40,965 [WARNING] [TATASTEEL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:41,004 [INFO]  -> [TATASTEEL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:41,688 [WARNING] [TCI.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:41,724 [INFO]  -> [TCI.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:42,387 [WARNING] [TCIEXP.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:42,424 [INFO]  -> [TCIEXP.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:43,132 [WARNING] [TEJASNET.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:43,171 [INFO]  -> [TEJASNET.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:43,880 [WARNING] [TEXRAIL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:43,918 [INFO]  -> [TEXRAIL.NS] Golden Rule Satisfied but alert is on cooldown (already alerted within the last 24 trading days). Skipping Telegram send.
+2026-12-12 06:41:44,090 [WARNING] [THERMAX.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:44,125 [INFO]  -> [THERMAX.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:44,787 [WARNING] [THYROCARE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:44,825 [INFO]  -> [THYROCARE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:45,492 [WARNING] [TIINDIA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:45,528 [INFO]  -> [TIINDIA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:46,213 [WARNING] [TIMETECHNO.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:46,250 [INFO]  -> [TIMETECHNO.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:46,915 [WARNING] [TIMKEN.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:46,951 [INFO]  -> [TIMKEN.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:47,642 [WARNING] [TRIDENT.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:47,680 [INFO]  -> [TRIDENT.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:48,349 [WARNING] [TRITURBINE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:48,385 [INFO]  -> [TRITURBINE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:49,064 [WARNING] [TTKPRESTIG.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:49,102 [INFO]  -> [TTKPRESTIG.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:49,795 [WARNING] [UNICHEMLAB.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:49,831 [INFO]  -> [UNICHEMLAB.NS] Golden Rule Satisfied but alert is on cooldown (already alerted within the last 24 trading days). Skipping Telegram send.
+2026-12-12 06:41:50,052 [WARNING] [UNOMINDA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:50,089 [INFO]  -> [UNOMINDA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:50,762 [WARNING] [UPL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:50,799 [INFO]  -> [UPL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:51,485 [WARNING] [VAIBHAVGBL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:51,523 [INFO]  -> [VAIBHAVGBL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:52,183 [WARNING] [VARROC.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:52,219 [INFO]  -> [VARROC.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:52,875 [WARNING] [VBL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:52,913 [INFO]  -> [VBL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:53,591 [WARNING] [VEDL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:53,628 [INFO]  -> [VEDL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:54,305 [WARNING] [VGUARD.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:54,342 [INFO]  -> [VGUARD.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:55,008 [WARNING] [VIJAYA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:55,045 [INFO]  -> [VIJAYA.NS] Golden Rule Satisfied but alert is on cooldown (already alerted within the last 24 trading days). Skipping Telegram send.
+2026-12-12 06:41:55,212 [WARNING] [VINATIORGA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:55,248 [INFO]  -> [VINATIORGA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:55,919 [WARNING] [VIPIND.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:55,956 [INFO]  -> [VIPIND.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:56,617 [WARNING] [VMART.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:56,655 [INFO]  -> [VMART.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:57,336 [WARNING] [VOLTAS.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:57,373 [INFO]  -> [VOLTAS.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:58,071 [WARNING] [VTL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:58,109 [INFO]  -> [VTL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:58,797 [WARNING] [WELCORP.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:58,834 [INFO]  -> [WELCORP.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:41:59,499 [WARNING] [WELSPUNLIV.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:41:59,536 [INFO]  -> [WELSPUNLIV.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:42:00,308 [WARNING] [WHIRLPOOL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:42:00,347 [INFO]  -> [WHIRLPOOL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:42:01,004 [WARNING] [WOCKPHARMA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:42:01,042 [INFO]  -> [WOCKPHARMA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:42:01,699 [WARNING] [YUKEN.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:42:01,736 [INFO]  -> [YUKEN.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:42:02,422 [WARNING] [ZFCVINDIA.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:42:02,460 [INFO]  -> [ZFCVINDIA.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:42:03,149 [WARNING] [ZYDUSLIFE.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:42:03,185 [INFO]  -> [ZYDUSLIFE.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:42:04,172 [WARNING] [ZYDUSWELL.NS] Historical price fetch failed: EmptyDataError: 
+[Empty] -> No results found. Try adjusting the query parameters.. Falling back to cached/fail-safe data — price will NOT advance this run.
+2026-12-12 06:42:04,211 [INFO]  -> [ZYDUSWELL.NS] Bypassed status. Failed strict quantitative thresholds.
+2026-12-12 06:42:04,711 [INFO] [Complete] Quant script loops finished successfully. Overwriting metrics...
+2026-12-12 06:42:08,704 [INFO] ✓ Central output matrix overwritten successfully.
